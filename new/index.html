@@ -177,6 +177,14 @@ h1.hero-title .grad { background: var(--grad); -webkit-background-clip: text; ba
   border-radius: 6px;
   border: 1px solid rgba(88,166,255,0.18);
 }
+.hero-tagline {
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin-bottom: 18px;
+  font-family: 'JetBrains Mono', monospace;
+}
 .hero-desc {
   color: var(--muted);
   font-size: 16px;
@@ -581,6 +589,7 @@ footer a:hover { color: var(--text); }
     <ul>
       <li><a class="link" href="#about">About</a></li>
       <li><a class="link" href="#skills">Skills</a></li>
+      <li><a class="link" href="#legacy">Legacy</a></li>
       <li><a class="link" href="#experience">Experience</a></li>
       <li><a class="link" href="#education">Education</a></li>
       <li><a class="link" href="#contact">Contact</a></li>
@@ -595,8 +604,9 @@ footer a:hover { color: var(--text); }
     <div class="container">
       <div class="hero-grid">
         <div>
-          <div class="eyebrow reveal"><span class="pulse"></span> Available for new projects</div>
+          <div class="eyebrow reveal"><span class="pulse"></span> Available for new projects · AI-Accelerated Delivery</div>
           <h1 class="hero-title reveal">Hi, I'm <span class="grad">Allan Laal</span>.</h1>
+          <p class="hero-tagline reveal">Old-School Foundations. <span class="grad">AI-Accelerated Delivery.</span></p>
           <p class="hero-sub reveal">Software developer building <code>scalable backends</code>, e-commerce & financial systems.</p>
           <p class="hero-desc reveal">Freelance full-stack web &amp; e-commerce developer with a passion for clean code. I design and ship robust, high-performance software — from multithreaded PHP and REST/GraphQL APIs to cloud infrastructure and machine-learning-driven automation. Based in Tallinn, Estonia.</p>
           <div class="hero-actions reveal">
@@ -658,7 +668,7 @@ footer a:hover { color: var(--text); }
             <li>Backend architecture & APIs</li>
             <li>E-commerce & financial systems</li>
             <li>Cloud infrastructure & DevOps</li>
-            <li>Legacy codebase modernization</li>
+            <li>AI-steered development & delivery</li>
           </ul>
         </div>
         <div class="card reveal">
@@ -671,6 +681,10 @@ footer a:hover { color: var(--text); }
             <li>Freelance & long-term engagements</li>
             <li>Education: Tallinn University of Technology</li>
           </ul>
+        </div>
+        <div class="card reveal" style="grid-column: 1 / -1;">
+          <h3><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M6 10a6 6 0 0 0 12 0"/><path d="M12 16v6"/><path d="M8 22h8"/></svg></span>AI-Accelerated Delivery</h3>
+          <p>Old-school foundations, new-school speed. I steer AI agents to do the heavy lifting — scaffolding, refactoring, tests, docs — while I own the architecture, review every line and ship. The result: veteran-level engineering at startup speed. Human architecture, AI execution.</p>
         </div>
       </div>
     </div>
@@ -690,18 +704,15 @@ footer a:hover { color: var(--text); }
         <div class="skill-group reveal">
           <div class="head"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div><h3>Backend Frameworks</h3></div>
           <div class="tags">
-            <span class="tag accent">PHP 5.6 → 8</span>
+            <span class="tag accent">PHP 8</span>
             <span class="tag">Laravel / Lumen</span>
             <span class="tag">Symfony</span>
-            <span class="tag">Zend / Yii2</span>
-            <span class="tag">Kohana / CI</span>
-            <span class="tag">NativeScript</span>
-            <span class="tag">React Native</span>
-            <span class="tag">jQuery</span>
-            <span class="tag">Joomla / Typo3</span>
             <span class="tag">Multithreaded PHP</span>
             <span class="tag">REST / GraphQL</span>
             <span class="tag">PSR standards</span>
+            <span class="tag">NativeScript</span>
+            <span class="tag">React Native</span>
+            <span class="tag">jQuery</span>
           </div>
         </div>
         <div class="skill-group reveal">
@@ -765,6 +776,34 @@ footer a:hover { color: var(--text); }
             <span class="tag">Open source (C/C++/Go/Java)</span>
             <span class="tag">Python</span>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEGACY -->
+  <section id="legacy">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="kicker">03b / legacy</div>
+          <h2 class="section-title">Legacy &amp; foundations<br>I still maintain.</h2>
+        </div>
+        <p class="section-desc">The battle-tested stack I grew up on — still in production, still supported.</p>
+      </div>
+      <div class="skill-group reveal" style="max-width:720px;">
+        <div class="tags">
+          <span class="tag">PHP 5.6 → 8 migrations</span>
+          <span class="tag">Zend Framework</span>
+          <span class="tag">Yii2</span>
+          <span class="tag">Kohana / CI</span>
+          <span class="tag">Joomla</span>
+          <span class="tag">Typo3</span>
+          <span class="tag">PSR standards</span>
+          <span class="tag">Legacy refactoring</span>
+          <span class="tag">EPP / domain APIs</span>
+          <span class="tag">Digital signing</span>
+          <span class="tag">DNS automation</span>
         </div>
       </div>
     </div>
