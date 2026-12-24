@@ -639,7 +639,7 @@ footer a:hover { color: var(--text); }
             </a>
           </div>
           <div class="hero-stats reveal">
-            <div class="stat"><div class="num">15+</div><div class="label">Years exp.</div></div>
+            <div class="stat"><div class="num" id="years-exp">21</div><div class="label">Years exp.</div></div>
             <div class="stat"><div class="num">8+</div><div class="label">Programming langs</div></div>
             <div class="stat"><div class="num">3</div><div class="label">Human langs</div></div>
             <div class="stat"><div class="num">2</div><div class="label">Dogs</div></div>
@@ -1019,6 +1019,8 @@ footer a:hover { color: var(--text); }
 <script>
 // Year
 document.getElementById('year').textContent = new Date().getFullYear();
+const yearsExp = document.getElementById('years-exp');
+if (yearsExp) yearsExp.textContent = new Date().getFullYear() - 2005;
 
 // Reveal on scroll
 const io = new IntersectionObserver((entries) => {
