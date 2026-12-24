@@ -167,7 +167,7 @@ nav a.link:hover { color: var(--text); background: rgba(255,255,255,0.04); }
   50% { box-shadow: 0 0 0 8px rgba(63,185,80,0); }
 }
 h1.hero-title {
-  font-size: clamp(40px, 6vw, 72px);
+  font-size: clamp(30px, 6vw, 72px);
   font-weight: 800;
   letter-spacing: -0.035em;
   line-height: 1.05;
@@ -241,9 +241,9 @@ h1.hero-title .grad { background: var(--grad); -webkit-background-clip: text; ba
 
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-  max-width: 560px;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  max-width: 760px;
 }
 .stat {
   padding: 14px 0;
@@ -320,7 +320,7 @@ section { padding: 90px 0; position: relative; }
 }
 .section-head .kicker::before { content: ''; width: 24px; height: 1px; background: var(--accent); }
 h2.section-title {
-  font-size: clamp(28px, 4vw, 40px);
+  font-size: clamp(24px, 4vw, 40px);
   font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1.15;
@@ -378,7 +378,7 @@ h2.section-title {
 /* Skills */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 20px;
 }
 .skill-group {
@@ -577,6 +577,8 @@ footer a:hover { color: var(--text); }
 }
 @media (max-width: 520px) {
   .hero-stats { grid-template-columns: 1fr 1fr; }
+  .container { padding: 0 16px; }
+  .hero { padding: 110px 0 50px; }
 }
 
 /* Scrollbar */
@@ -635,6 +637,8 @@ footer a:hover { color: var(--text); }
           <div class="hero-stats reveal">
             <div class="stat"><div class="num">15+</div><div class="label">Years exp.</div></div>
             <div class="stat"><div class="num">8+</div><div class="label">Languages</div></div>
+            <div class="stat"><div class="num">2</div><div class="label">Dogs</div></div>
+            <div class="stat"><div class="num">5</div><div class="label">Cars</div></div>
             <div class="stat"><div class="num">∞</div><div class="label">Coffee cups</div></div>
           </div>
         </div>
