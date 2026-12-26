@@ -242,9 +242,9 @@ h1.hero-title .grad { background: var(--grad); -webkit-background-clip: text; ba
 
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(8, 1fr);
+  grid-template-columns: repeat(9, 1fr);
   gap: 12px;
-  max-width: 1100px;
+  max-width: 1200px;
 }
 .stat {
   padding: 14px 0;
@@ -640,6 +640,7 @@ footer a:hover { color: var(--text); }
           </div>
           <div class="hero-stats reveal">
             <div class="stat"><div class="num" id="years-exp">21</div><div class="label">Years exp.</div></div>
+            <div class="stat"><div class="num" id="linux-exp">19</div><div class="label">Linux exp.</div></div>
             <div class="stat"><div class="num">8+</div><div class="label">Programming langs</div></div>
             <div class="stat"><div class="num">3</div><div class="label">Human langs</div></div>
             <div class="stat"><div class="num">2</div><div class="label">Dogs</div></div>
@@ -1021,6 +1022,8 @@ footer a:hover { color: var(--text); }
 document.getElementById('year').textContent = new Date().getFullYear();
 const yearsExp = document.getElementById('years-exp');
 if (yearsExp) yearsExp.textContent = new Date().getFullYear() - 2005;
+const linuxExp = document.getElementById('linux-exp');
+if (linuxExp) linuxExp.textContent = new Date().getFullYear() - 2007;
 
 // Reveal on scroll
 const io = new IntersectionObserver((entries) => {
